@@ -3,4 +3,4 @@
 * [Async Await in Typescript - Qiita](https://qiita.com/ohgiwk/items/aeb8a726e2b6bfc33a49)
 * [async await の使い方 - Qiita](https://qiita.com/niusounds/items/37c1f9b021b62194e077)
 * [async/await の例外処理まとめ - Qiita](https://qiita.com/okashoi/items/e7992a23e5e9193cde9f)
-* 
+* [JavaScript - TypeScriptでカスタムエラークラスを作成する方法について｜teratail](https://teratail.com/questions/114258)
